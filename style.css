@@ -1,0 +1,40 @@
+body { margin:0; font-family:Arial; }
+
+nav {
+  display:flex;
+  justify-content:space-between;
+  background:#333;
+  color:white;
+  padding:10px;
+}
+
+ul {
+  display:flex;
+  list-style:none;
+}
+
+ul li { margin:0 10px; }
+
+ul li a {
+  color:white;
+  text-decoration:none;
+}
+
+section {
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+#home { background:#3498db; }
+#about { background:#2ecc71; }
+#projects { background:#e74c3c; }
+
+button { display:none; }
+
+@media(max-width:600px){
+  ul { display:none; flex-direction:column; }
+  ul.show { display:flex; }
+  button { display:block; }
+}
